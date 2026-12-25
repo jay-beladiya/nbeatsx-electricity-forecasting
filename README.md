@@ -70,13 +70,15 @@ The model is evaluated on a held-out 7-day test set with five metrics and seven 
 
 ## Results
 
+Held-out 7-day test set, from the executed `main.ipynb` (Section 6):
+
 | Metric   | Value |
 |----------|-------|
-| MAE      | *run notebook* |
-| RMSE     | *run notebook* |
-| MAPE     | *run notebook* |
-| sMAPE    | *run notebook* |
-| Accuracy | *run notebook* |
+| MAE      | 1,595.86 MW |
+| RMSE     | 1,654.18 MW |
+| MAPE     | 10.29% |
+| sMAPE    | 9.76% |
+| Accuracy | 89.71% |
 
 ## Tests
 
