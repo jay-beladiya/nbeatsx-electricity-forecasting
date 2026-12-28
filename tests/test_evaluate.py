@@ -26,4 +26,4 @@ def test_compute_metrics_returns_all_keys():
     y_true = np.array([100.0, 200.0])
     y_pred = np.array([110.0, 190.0])
     metrics = compute_metrics(y_true, y_pred)
-    assert set(metrics.keys()) == {"MAE", "RMSE", "MAPE", "sMAPE"}
+    assert set(metrics.keys()) == {"MAE", "RMSE", "MAPE", "sMAPE", "Accuracy"}
